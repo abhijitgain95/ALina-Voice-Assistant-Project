@@ -1,12 +1,15 @@
+==================================================
+              ALINA AI ASSISTANT
+==================================================
 
-def start_alina():
-    print("=" * 40)
-    print("       ALINA AI ASSISTANT")
-    print("=" * 40)
+Hello! I am Alina.
+Your personal AI assistant.
+How can I help you today?
 
-    print("Hello! I am Alina.")
-    print("Your personal AI assistant.")
-    print("How can I help you today?")
+You: Hello Alina
 
-if __name__ == "__main__":
-    start_alina()
+ALINA: Hello! How can I help you?
+
+You: exit
+
+ALINA: Goodbye! Have a great day.
